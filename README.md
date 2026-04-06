@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AdvaitAI - Premium Cinematic Portfolio Website
 
 A production-grade, Awwwards-level portfolio website for AdvaitAI featuring scroll-driven cinematic animations, text reveals, parallax effects, and advanced micro-interactions. Built with Next.js 16, TypeScript, Framer Motion, and Lenis smooth scrolling.
@@ -231,3 +232,6 @@ For issues and questions:
 2. Review [IMPLEMENTATION_CHECKLIST.md](./IMPLEMENTATION_CHECKLIST.md) for status
 3. Follow [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md) for deployment
 4. Contact the development team for further assistance
+=======
+# Advait-AI
+>>>>>>> d5b3245a78937f9ce67fd72b2f90b7a271f43e65
